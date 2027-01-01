@@ -1,0 +1,49 @@
+{
+  "train": {
+    "split": "train",
+    "num_images": 23431,
+    "num_annotations": 117155,
+    "missing_image_files": 0,
+    "captions_with_carriage_return": 0,
+    "precanned_captions": 15159,
+    "precanned_caption_pct": 12.94,
+    "rejected_captions": 1421,
+    "rejected_caption_pct": 1.21,
+    "images_text_detected": 14701,
+    "images_text_detected_pct": 62.74,
+    "images_majority_precanned_ge3": 2134,
+    "images_majority_precanned_pct": 9.11,
+    "images_zero_valid_captions": 565,
+    "valid_caption_words_mean": 12.04,
+    "valid_caption_words_median": 11,
+    "valid_caption_words_p10": 8,
+    "valid_caption_words_p90": 17,
+    "valid_caption_words_max": 113
+  },
+  "val": {
+    "split": "val",
+    "num_images": 7750,
+    "num_annotations": 38750,
+    "missing_image_files": 0,
+    "captions_with_carriage_return": 0,
+    "precanned_captions": 5167,
+    "precanned_caption_pct": 13.33,
+    "rejected_captions": 438,
+    "rejected_caption_pct": 1.13,
+    "images_text_detected": 5018,
+    "images_text_detected_pct": 64.75,
+    "images_majority_precanned_ge3": 751,
+    "images_majority_precanned_pct": 9.69,
+    "images_zero_valid_captions": 208,
+    "valid_caption_words_mean": 12.05,
+    "valid_caption_words_median": 11,
+    "valid_caption_words_p10": 8,
+    "valid_caption_words_p90": 17,
+    "valid_caption_words_max": 155
+  },
+  "splits": {
+    "train": 22431,
+    "dev": 1000,
+    "val": 7750
+  }
+}

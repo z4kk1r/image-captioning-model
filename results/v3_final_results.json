@@ -1,0 +1,106 @@
+{
+  "dev_best": {
+    "overall": {
+      "n_images": 983,
+      "BLEU-4": 21.15,
+      "METEOR": 21.34,
+      "ROUGE-L": 41.51,
+      "CIDEr": 80.14,
+      "CLIPScore": 0.7601,
+      "RefCLIPScore": 0.7826,
+      "unsup_noun_pct": 36.48,
+      "cap_with_unsup_pct": 83.01,
+      "avg_words": 12.86
+    },
+    "text_detected": {
+      "n_images": 628,
+      "BLEU-4": 23.51,
+      "METEOR": 23.32,
+      "ROUGE-L": 44.85,
+      "CIDEr": 92.41,
+      "CLIPScore": 0.7824,
+      "RefCLIPScore": 0.7966,
+      "unsup_noun_pct": 36.92,
+      "cap_with_unsup_pct": 83.76,
+      "avg_words": 12.55
+    },
+    "no_text": {
+      "n_images": 355,
+      "BLEU-4": 17.2,
+      "METEOR": 17.82,
+      "ROUGE-L": 35.6,
+      "CIDEr": 57.23,
+      "CLIPScore": 0.7206,
+      "RefCLIPScore": 0.7579,
+      "unsup_noun_pct": 35.27,
+      "cap_with_unsup_pct": 81.43,
+      "avg_words": 13.39
+    },
+    "behavior": {
+      "n_total": 1000,
+      "n_unclear_gt": 91,
+      "unclear_recall_pct": 63.74,
+      "n_strict_clear": 692,
+      "false_unclear_pct": 3.9,
+      "quoted_count": 37,
+      "quoted_faithful_pct": 64.86,
+      "ocr_token_adoption_pct": 74.36
+    }
+  },
+  "val": {
+    "overall": {
+      "n_images": 7542,
+      "BLEU-4": 20.16,
+      "METEOR": 20.78,
+      "ROUGE-L": 40.45,
+      "CIDEr": 72.45,
+      "CLIPScore": 0.7528,
+      "RefCLIPScore": 0.7787,
+      "unsup_noun_pct": 37.96,
+      "cap_with_unsup_pct": 82.33,
+      "avg_words": 13.03,
+      "unsup_noun_incl_ocr_pct": 24.74
+    },
+    "text_detected": {
+      "n_images": 5010,
+      "BLEU-4": 21.97,
+      "METEOR": 22.5,
+      "ROUGE-L": 43.12,
+      "CIDEr": 80.28,
+      "CLIPScore": 0.7708,
+      "RefCLIPScore": 0.7913,
+      "unsup_noun_pct": 38.87,
+      "cap_with_unsup_pct": 82.99,
+      "avg_words": 12.92
+    },
+    "no_text": {
+      "n_images": 2532,
+      "BLEU-4": 16.6,
+      "METEOR": 17.39,
+      "ROUGE-L": 35.17,
+      "CIDEr": 54.49,
+      "CLIPScore": 0.7174,
+      "RefCLIPScore": 0.7538,
+      "unsup_noun_pct": 35.1,
+      "cap_with_unsup_pct": 80.75,
+      "avg_words": 13.24
+    },
+    "behavior": {
+      "n_total": 7750,
+      "n_unclear_gt": 751,
+      "unclear_recall_pct": 75.1,
+      "n_strict_clear": 5222,
+      "false_unclear_pct": 4.17,
+      "quoted_count": 377,
+      "quoted_faithful_pct": 56.76,
+      "ocr_token_adoption_pct": 72.82
+    }
+  },
+  "blur_severity_curve_v3": {
+    "L0": 0.0,
+    "L1": 16.0,
+    "L2": 72.0,
+    "L3": 94.0,
+    "L4": 98.0
+  }
+}

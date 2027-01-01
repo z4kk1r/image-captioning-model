@@ -1,0 +1,21 @@
+base_model: Salesforce/blip2-opt-2.7b
+adapter_repo: B4BUK4/vizwiz-alttext-lora-v3-final
+ocr_engine: rapidocr (PP-OCRv6, max_side=1024, conf>=0.60, clean_ocr_tokens_v3)
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, out_proj]
+  trainable_params: 10485760
+training:
+  epochs: 4
+  effective_batch_size: 32
+  lr: 1.2e-4
+  warmup_ratio: 0.03
+  precision: fp16
+  max_caption_tokens: 72
+decoding:
+  num_beams: 5
+  max_new_tokens: 65
+  no_repeat_ngram_size: 3
+  eos_token_id: 2

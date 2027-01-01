@@ -1,0 +1,115 @@
+{
+  "selected_epoch": 4,
+  "dev_best": {
+    "overall": {
+      "n_images": 983,
+      "BLEU-4": 27.42,
+      "METEOR": 22.48,
+      "ROUGE-L": 47.68,
+      "CIDEr": 94.86,
+      "CLIPScore": 0.7482,
+      "RefCLIPScore": 0.7869,
+      "unsup_noun_pct": 28.56,
+      "cap_with_unsup_pct": 68.16,
+      "avg_words": 11.02
+    },
+    "text_detected": {
+      "n_images": 628,
+      "BLEU-4": 32.52,
+      "METEOR": 25.31,
+      "ROUGE-L": 53.15,
+      "CIDEr": 111.38,
+      "CLIPScore": 0.7693,
+      "RefCLIPScore": 0.804,
+      "unsup_noun_pct": 27.37,
+      "cap_with_unsup_pct": 66.94,
+      "avg_words": 10.66
+    },
+    "no_text": {
+      "n_images": 355,
+      "BLEU-4": 19.07,
+      "METEOR": 17.69,
+      "ROUGE-L": 37.99,
+      "CIDEr": 63.62,
+      "CLIPScore": 0.7107,
+      "RefCLIPScore": 0.7566,
+      "unsup_noun_pct": 31.85,
+      "cap_with_unsup_pct": 70.8,
+      "avg_words": 11.66
+    },
+    "behavior": {
+      "n_total": 1000,
+      "n_unclear_gt": 91,
+      "unclear_recall_pct": 69.23,
+      "n_strict_clear": 692,
+      "false_unclear_pct": 3.03,
+      "quoted_count": 8,
+      "quoted_faithful_pct": 62.5,
+      "ocr_token_adoption_pct": 54.69
+    }
+  },
+  "val": {
+    "overall": {
+      "n_images": 7542,
+      "BLEU-4": 26.77,
+      "METEOR": 22.01,
+      "ROUGE-L": 46.87,
+      "CIDEr": 88.89,
+      "CLIPScore": 0.7417,
+      "RefCLIPScore": 0.7846,
+      "unsup_noun_pct": 28.85,
+      "cap_with_unsup_pct": 68.32,
+      "avg_words": 11.02
+    },
+    "text_detected": {
+      "n_images": 5010,
+      "BLEU-4": 30.96,
+      "METEOR": 24.53,
+      "ROUGE-L": 51.6,
+      "CIDEr": 100.73,
+      "CLIPScore": 0.7575,
+      "RefCLIPScore": 0.7981,
+      "unsup_noun_pct": 27.85,
+      "cap_with_unsup_pct": 68.05,
+      "avg_words": 10.75
+    },
+    "no_text": {
+      "n_images": 2532,
+      "BLEU-4": 19.01,
+      "METEOR": 17.25,
+      "ROUGE-L": 37.52,
+      "CIDEr": 62.17,
+      "CLIPScore": 0.7106,
+      "RefCLIPScore": 0.7579,
+      "unsup_noun_pct": 31.95,
+      "cap_with_unsup_pct": 68.97,
+      "avg_words": 11.55
+    },
+    "behavior": {
+      "n_total": 7750,
+      "n_unclear_gt": 751,
+      "unclear_recall_pct": 72.17,
+      "n_strict_clear": 5222,
+      "false_unclear_pct": 3.24,
+      "quoted_count": 86,
+      "quoted_faithful_pct": 54.65,
+      "ocr_token_adoption_pct": 50.29
+    }
+  },
+  "blur_severity_curve": {
+    "trackA": {
+      "L0": 0.0,
+      "L1": 0.0,
+      "L2": 0.0,
+      "L3": 0.0,
+      "L4": 12.0
+    },
+    "phase4": {
+      "L0": 0.0,
+      "L1": 12.0,
+      "L2": 64.0,
+      "L3": 92.0,
+      "L4": 100.0
+    }
+  }
+}

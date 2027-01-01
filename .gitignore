@@ -1,0 +1,9 @@
+wandb/
+.env
+checkpoints/
+data/
+results/preds_*.json
+*.pt
+*.safetensors
+__pycache__/
+.ipynb_checkpoints/
